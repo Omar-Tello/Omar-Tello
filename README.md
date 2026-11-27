@@ -2,13 +2,18 @@
   <div style="background:#161b22; padding:12px; border-radius:10px; margin-bottom:10px;">
     <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="120" alt="gif" style="margin-bottom:10px;">
 <pre>
-> whoami
+⛬ whoami
 Omar Tello
 </pre>
   </div>
-  <div style="background:#161b22; padding:12px; border-radius:10px; margin-bottom:10px;">
+<div style="background:#161b22; padding:12px; border-radius:10px; margin-bottom:10px;">
 <pre>
-> focus
+⏻ current job
+Research & Development Department at <a href="URL_DE_DIGITALIZARTE" style="color:#00ff88;" target="_blank" rel="noopener noreferrer">Digitalizarte Inc.</a>
+</pre>
+</div>  
+<pre>
+⌥ focus
 AI • Education Tech • Data Science • Web Systems 
 </pre>
   </div>
