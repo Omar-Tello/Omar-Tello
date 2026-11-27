@@ -9,7 +9,7 @@ Omar Tello
 <div style="background:#161b22; padding:12px; border-radius:10px; margin-bottom:10px;">
 <pre>
 ⏻ current job
-Research & Development Department at <a href="URL_DE_DIGITALIZARTE" style="color:#00ff88;" target="_blank" rel="noopener noreferrer">Digitalizarte Inc.</a>
+Research & Development Department at <a href="https://digitalizarte.pe/" style="color:#00ff88;" target="_blank" rel="noopener noreferrer">Inc. Digitalizarte</a>
 </pre>
 </div>  
 <pre>
